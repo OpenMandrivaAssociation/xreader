@@ -22,7 +22,7 @@
 %define girxreaderview		%mklibname xreaderview-gir %{gir_major}
 
 Name:           xreader
-Version:        4.8.0
+Version:        4.8.1
 Release:        1
 Summary:        Simple document viewer
 License:        GPLv2 and LGPLv2
